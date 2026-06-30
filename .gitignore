@@ -1,0 +1,52 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.turbo/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local databases and runtime data
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+data/
+autopilot-project/data/
+autopilot-project/**/chrome-profile/
+autopilot-project/**/browser-profile/
+
+# Generated documents and reports
+output/
+reports/
+autopilot-project/output/
+autopilot-project/reports/
+
+# Reference repositories and downloaded archives
+autopilot-project/research/repos/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
